@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Memory Map</title>
+  </head>
+  <body id="top">
+    <header>
+      <h1>Campus Memory Map</h1>
+      <p>A small guide to places that make a campus easier to navigate.</p>
+    </header>
+    <nav aria-label="Page contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#library">Library</a></li>
+        <li><a href="#lab">Computer Lab</a></li>
+        <li><a href="#garden">Quiet Garden</a></li>
+        <li><a href="#hours">Opening periods</a></li>
+        <li><a href="#feedback">Suggest a change</a></li>
+      </ul>
+    </nav>
+    <hr />
+    <main>
+      <section id="library">
+        <h2>Library</h2>
+        <p>
+          <strong>Purpose:</strong> Reading, reference work and quiet study.
+        </p>
+        <p><strong>Carry:</strong> Student identification and your notebook.</p>
+        <p>
+          <strong>Route hint:</strong> Follow the main corridor from the central
+          entrance.
+        </p>
+        <ol>
+          <li>Check the catalogue or ask at the desk.</li>
+          <li>Keep shared material in its place.</li>
+          <li>Leave the desk ready for the next student.</li>
+        </ol>
+      </section>
+      <section id="lab">
+        <h2>Computer Lab</h2>
+        <p>
+          <strong>Purpose:</strong> Practical programming and supervised
+          computer work.
+        </p>
+        <p>
+          <strong>Carry:</strong> Your exercise sheet and required login
+          details.
+        </p>
+        <ul>
+          <li>Save work in the assigned folder.</li>
+          <li>Log out before leaving.</li>
+          <li>Report damaged equipment to the supervisor.</li>
+        </ul>
+      </section>
+      <section id="garden">
+        <h2>Quiet Garden</h2>
+        <p>
+          A shared place for a short break, reading or planning the next study
+          session.
+        </p>
+        <p>Use the space respectfully and keep it clean for other people.</p>
+      </section>
+      <section id="hours">
+        <h2>Opening periods</h2>
+        <table>
+          <caption>
+            Illustrative weekly schedule - confirm locally before visiting
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Place</th>
+              <th scope="col">Weekdays</th>
+              <th scope="col">Saturday</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Library</td>
+              <td>09:00-17:00</td>
+              <td>09:00-13:00</td>
+            </tr>
+            <tr>
+              <td>Computer Lab</td>
+              <td>10:00-16:00</td>
+              <td>By schedule</td>
+            </tr>
+            <tr>
+              <td>Quiet Garden</td>
+              <td>Campus hours</td>
+              <td>Campus hours</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="feedback">
+        <h2>Suggest a change</h2>
+        <p>This demonstration form does not send or store data yet.</p>
+        <form action="#feedback" method="get">
+          <p>
+            <label for="visitor-name">Your name</label><br />
+            <input id="visitor-name" name="visitor_name" type="text" required />
+          </p>
+          <p>
+            <label for="place">Place</label><br />
+            <select id="place" name="place">
+              <option value="library">Library</option>
+              <option value="lab">Computer Lab</option>
+              <option value="garden">Quiet Garden</option>
+            </select>
+          </p>
+          <p>
+            <label for="suggestion">Suggestion</label><br />
+            <textarea
+              id="suggestion"
+              name="suggestion"
+              rows="4"
+              cols="40"
+              required
+            ></textarea>
+          </p>
+          <button type="submit">Preview suggestion</button>
+          <button type="reset">Clear form</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <hr />
+      <p>Campus Memory Map - a practice project built with HTML only.</p>
+      <p><a href="#top">Return to the top</a></p>
+    </footer>
+  </body>
+</html>
