@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Skill Exchange</title>
+  </head>
+  <body>
+    <header>
+      <h1>Local Skill Exchange</h1>
+      <p>Find a neighbour who can share a skill, and offer one of your own.</p>
+    </header>
+    <nav aria-label="Main navigation">
+      <a href="#offers">Browse offers</a> |
+      <a href="#rules">Community rules</a> |
+      <a href="#request">Make a request</a>
+    </nav>
+    <main>
+      <section id="offers">
+        <h2>Sample skill offers</h2>
+        <table>
+          <caption>
+            Demonstration entries only
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Skill</th>
+              <th scope="col">Offer</th>
+              <th scope="col">Suggested format</th>
+              <th scope="col">Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Basic computer use</td>
+              <td>Help a beginner organise files</td>
+              <td>30-minute session</td>
+              <td>Beginner</td>
+            </tr>
+            <tr>
+              <td>Poster design</td>
+              <td>Review a simple poster</td>
+              <td>One feedback round</td>
+              <td>Beginner</td>
+            </tr>
+            <tr>
+              <td>Spoken English</td>
+              <td>Practise a short conversation</td>
+              <td>Paired practice</td>
+              <td>All levels</td>
+            </tr>
+            <tr>
+              <td>Gardening</td>
+              <td>Explain seedling care</td>
+              <td>Demonstration</td>
+              <td>Beginner</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="categories">
+        <h2>Skill categories</h2>
+        <ul>
+          <li>
+            Digital skills
+            <ul>
+              <li>Computer basics</li>
+              <li>Document formatting</li>
+              <li>Basic web design</li>
+            </ul>
+          </li>
+          <li>
+            Creative skills
+            <ul>
+              <li>Drawing</li>
+              <li>Photography</li>
+              <li>Poster design</li>
+            </ul>
+          </li>
+          <li>
+            Everyday skills
+            <ul>
+              <li>Gardening</li>
+              <li>Organising</li>
+              <li>Study planning</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+      <section id="rules">
+        <h2>Community rules</h2>
+        <ol>
+          <li>Agree on the activity and time before meeting.</li>
+          <li>Respect each person's time and boundaries.</li>
+          <li>
+            Do not share another person's contact details without permission.
+          </li>
+          <li>
+            Keep the exchange honest: state what you can and cannot teach.
+          </li>
+        </ol>
+      </section>
+      <section id="request">
+        <h2>Request a skill exchange</h2>
+        <p>
+          This HTML-only form is for practice and does not submit to a server.
+        </p>
+        <form action="#request" method="get">
+          <p>
+            <label for="name">Name</label><br /><input
+              id="name"
+              name="name"
+              type="text"
+              required
+            />
+          </p>
+          <p>
+            <label for="skill">Skill you want to learn</label><br /><input
+              id="skill"
+              name="skill"
+              type="text"
+              required
+            />
+          </p>
+          <fieldset>
+            <legend>Preferred format</legend>
+            <label
+              ><input type="radio" name="format" value="in-person" required />
+              In person</label
+            ><br />
+            <label
+              ><input type="radio" name="format" value="online" /> Online</label
+            ><br />
+            <label
+              ><input type="radio" name="format" value="either" /> Either</label
+            >
+          </fieldset>
+          <p>
+            <label for="offer">A skill you can offer in return</label
+            ><br /><input id="offer" name="offer" type="text" />
+          </p>
+          <p>
+            <label for="details">Additional details</label><br /><textarea
+              id="details"
+              name="details"
+              rows="4"
+              cols="40"
+            ></textarea>
+          </p>
+          <button type="submit">Preview request</button>
+          <button type="reset">Reset</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <hr />
+      <p>Local Skill Exchange - HTML practice project.</p>
+    </footer>
+  </body>
+</html>
