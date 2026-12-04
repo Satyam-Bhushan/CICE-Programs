@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  color: #253247;
+  background: #f3f6fa;
+}
+h1,
+h2 {
+  color: #174a70;
+}
+#main-title {
+  text-align: center;
+}
+.menu {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+.menu a {
+  color: #175c68;
+  text-decoration: none;
+}
+.menu > a {
+  font-weight: 700;
+}
+.menu a:hover {
+  text-decoration: underline;
+}
+.card {
+  max-width: 720px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border: 1px solid #d7e0e8;
+  border-radius: 12px;
+}
+h2 + p {
+  margin-top: 0;
+}
+h2 ~ p {
+  color: #475569;
+}
+input [type="email"] {
+  width: 100%;
+  padding: 9px;
+  background: white;
+  border: 1px solid #aab7c4;
+  border-radius: 6px;
+}
+.course-list li::marker {
+  color: #16806a;
+}
+.card p::first-letter {
+  font-weight: 700;
+}

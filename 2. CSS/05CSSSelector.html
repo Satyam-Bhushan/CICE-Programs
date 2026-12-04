@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Selector Practice</title>
+    <link rel="stylesheet" href="05style.css" />
+  </head>
+  <body>
+    <header id="main-header">
+      <h1 id="main-title">Campus Learning Hub</h1>
+      <nav class="menu" aria-label="Main navigation">
+        <a href="#courses">Courses</a>
+        <span><a href="#about">About</a></span>
+      </nav>
+    </header>
+    <main>
+      <section id="courses" class="card">
+        <h2>Available courses</h2>
+        <p>This paragraph directly follows the section heading.</p>
+        <p>A second paragraph is also a sibling of the heading.</p>
+        <ul class="course-list">
+          <li>HTML</li>
+          <li>CSS</li>
+        </ul>
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="name@example.com" />
+      </section>
+      <section id="about" class="card">
+        <h2>About</h2>
+        <p>Practice selectors by changing the stylesheet.</p>
+      </section>
+    </main>
+  </body>
+</html>
