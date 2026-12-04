@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fieldset and Legend</title>
+  </head>
+  <body>
+    <form action="submit.php" method="post">
+      <fieldset>
+        <legend>Contact preference</legend>
+        <label
+          ><input
+            type="radio"
+            name="contact_method"
+            value="email"
+            required
+          />Email</label
+        >
+        <label
+          ><input
+            type="radio"
+            name="contact_method"
+            value="phone"
+          />Phone</label
+        >
+      </fieldset>
+      <button type="submit">Save preference</button>
+    </form>
+  </body>
+</html>
