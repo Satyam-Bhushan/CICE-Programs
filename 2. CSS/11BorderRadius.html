@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Border and Radius</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 20px;
+      }
+      .box {
+        width: 180px;
+        min-height: 120px;
+        padding: 18px;
+        border: 3px solid #31566f;
+        background: #e8f0f5;
+      }
+      .one {
+        border-radius: 12px;
+      }
+      .two {
+        border-radius: 8px 20px;
+      }
+      .three {
+        border-radius: 8px 20px 4px;
+      }
+      .four {
+        border-radius: 8px 20px 4px 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box one">One value</div>
+    <div class="box two">Two values</div>
+    <div class="box three">Three values</div>
+    <div class="box four">Four values</div>
+  </body>
+</html>
