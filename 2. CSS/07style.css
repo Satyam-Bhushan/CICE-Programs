@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  padding: 24px;
+  color: #253247;
+  background-color: #eef2f6;
+  font-family: Arial, sans-serif;
+}
+.hero {
+  min-height: 260px;
+  padding: 40px;
+  color: white;
+  background-image:
+    linear-gradient(rgba(9, 28, 45, 0.65), rgba(9, 28, 45, 0.65)),
+    url("images/campus.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: scroll;
+}
+.panel {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #d5dde6;
+}
