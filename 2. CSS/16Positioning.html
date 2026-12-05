@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS Positioning</title>
+    <style>
+      body {
+        min-height: 1200px;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      .card {
+        position: relative;
+        width: 300px;
+        padding: 30px;
+        background: #e8f0f5;
+      }
+      .badge {
+        position: absolute;
+        top: 8px;
+        right: 8px;
+        padding: 4px 8px;
+        background: #174a70;
+        color: white;
+      }
+      .sticky-note {
+        position: sticky;
+        top: 0;
+        padding: 10px;
+        background: #fff3cd;
+      }
+      .fixed-help {
+        position: fixed;
+        right: 16px;
+        bottom: 16px;
+        padding: 10px;
+        background: #174a70;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="sticky-note">
+      Sticky notice: it remains near the top while scrolling.
+    </p>
+    <section class="card">
+      <span class="badge">NEW</span>
+      <h1>Relative parent</h1>
+      <p>The badge is absolutely positioned inside this card.</p>
+    </section>
+    <p>Scroll the page to observe the sticky notice.</p>
+    <p class="fixed-help">Help desk</p>
+  </body>
+</html>
