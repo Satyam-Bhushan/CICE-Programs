@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Float Example</title>
+    <style>
+      body {
+        max-width: 760px;
+        margin: 30px auto;
+        padding: 0 16px;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+      }
+      .thumbnail {
+        float: left;
+        width: 150px;
+        height: 110px;
+        margin: 0 16px 12px 0;
+        object-fit: cover;
+        background: #dbeafe;
+      }
+      .clear {
+        clear: both;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Library introduction</h1>
+    <img class="thumbnail" src="images/library.avif" alt="Campus library" />
+    <p>
+      The image floats to the left, and the paragraph text flows around it. Use
+      a meaningful alternative text for an informative image.
+    </p>
+    <p class="clear">
+      This paragraph starts below the floated image because it clears the float.
+    </p>
+  </body>
+</html>
