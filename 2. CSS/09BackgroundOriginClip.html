@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Background Origin and Clip</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      .panel {
+        width: 320px;
+        padding: 30px;
+        border: 12px dashed #31566f;
+        background: #dceef4;
+        background-origin: padding-box;
+        background-clip: padding-box;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Background box areas</h1>
+    <div class="panel">
+      The background is positioned from and painted within the padding box.
+    </div>
+  </body>
+</html>
