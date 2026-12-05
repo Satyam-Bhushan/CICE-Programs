@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Display Values</title>
+    <style>
+      .block {
+        display: block;
+        padding: 8px;
+        margin: 6px;
+        background: #dbeafe;
+      }
+      .inline {
+        display: inline;
+        padding: 8px;
+        background: #dcfce7;
+      }
+      .inline-block {
+        display: inline-block;
+        width: 130px;
+        padding: 8px;
+        background: #fef3c7;
+      }
+      .flex {
+        display: flex;
+        gap: 8px;
+        margin-top: 16px;
+      }
+      .flex span {
+        padding: 12px;
+        background: #e9d5ff;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Display practice</h1>
+    <div class="block">Block item</div>
+    <span class="inline">Inline A</span><span class="inline">Inline B</span>
+    <p>
+      <span class="inline-block">Inline-block A</span
+      ><span class="inline-block">Inline-block B</span>
+    </p>
+    <div class="flex">
+      <span>Flex 1</span><span>Flex 2</span><span>Flex 3</span>
+    </div>
+  </body>
+</html>
