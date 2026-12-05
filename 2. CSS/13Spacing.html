@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Margin and Padding</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #edf2f7;
+      }
+      .outer {
+        width: min(600px, 90%);
+        margin: 30px auto;
+        padding: 20px;
+        background: #dbeafe;
+      }
+      .inner {
+        min-height: 100px;
+        margin: 10px 20px 30px 10px;
+        padding: 20px 28px;
+        border: 2px solid #1e4e79;
+        background: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="outer"><div class="inner">The blue outside area demonstrates outer spacing. The white inside area demonstrates padding.</div>
+  </body>
+</html>
