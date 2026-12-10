@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Multiple Columns</title>
+    <style>
+      body {
+        max-width: 900px;
+        margin: 30px auto;
+        padding: 0 18px;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+      }
+      .story {
+        column-count: 2;
+        column-gap: 28px;
+        column-rule: 1px solid #ccd5df;
+      }
+      @media (max-width: 600px) {
+        .story {
+          column-count: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>History of the Campus Library</h1>
+    <div class="story">
+      <p>
+        The library began as a small reading room for students. Over time, the
+        collection grew to include books, journals and digital material. Study
+        spaces were arranged so learners could read quietly or work together.
+      </p>
+      <p>
+        Today the Library provides access to learning resources and shared study
+        areas. Students can use catalogue to find books and ask the help desk
+        about available services. The page uses multiple columns on wider
+        screens and one column on narrow screens.
+      </p>
+    </div>
+  </body>
+</html>
