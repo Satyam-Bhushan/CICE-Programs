@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Transition</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 30px;
+      }
+      .action {
+        padding: 14px 20px;
+        border: 0;
+        border-radius: 8px;
+        background: #174a70;
+        color: white;
+        cursor: pointer;
+        transition:
+          background-color 0.25s ease,
+          transform 0.25s ease;
+      }
+      .action:hover {
+        background: #0f766e;
+        transform: translateY(-3px);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Transition example</h1>
+    <button class="action" type="button">Move pointer over me</button>
+  </body>
+</html>
