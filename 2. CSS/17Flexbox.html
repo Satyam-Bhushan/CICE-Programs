@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox Layout</title>
+    <style>
+              body { font-family: Arial, sans-serif; padding: 24px; background: #f4f7fb; }
+              .toolbar { display: flex; flex-direction: row; justify-content: space-between; align-items: center;
+                  flex
+      wrap: wrap; gap: 12px; padding: 16px; background: white; }
+              .toolbar a { padding: 9px 12px; background: #dceef4; text-decoration: none; color: #174a70; }
+              .cards { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 20px; }
+              .card { flex: 1 1 180px; padding: 20px; background: white; border: 1px solid #ccd5df; border-radius:
+      10px; }
+    </style>
+  </head>
+  <body>
+    <nav class="toolbar" aria-label="Main navigation">
+      <strong>Learning Hub</strong>
+      <div><a href="#html">HTML</a><a href="#css">CSS</a></div>
+    </nav>
+    <main class="cards">
+      <article id="html" class="card">
+        <h2>HTML</h2>
+        <p>Page structure.</p>
+      </article>
+      <article id="css" class="card">
+        <h2>CSS</h2>
+        <p>Visual presentation.</p>
+      </article>
+      <article class="card">
+        <h2>JavaScript</h2>
+        <p>Interaction.</p>
+      </article>
+    </main>
+  </body>
+</html>
