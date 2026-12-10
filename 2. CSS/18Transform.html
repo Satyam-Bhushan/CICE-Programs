@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transform Examples</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 25px;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 35px;
+        padding: 20px;
+      }
+      .box {
+        width: 110px;
+        height: 80px;
+        display: grid;
+        place-items: center;
+        background: #dccef4;
+        border: 2px solid #174a70;
+      }
+      .move {
+        transform: translate(10px, 5px);
+      }
+      .rotate {
+        transform: rotate(8deg);
+      }
+      .scale {
+        transform: scale(1.1);
+      }
+      .skew {
+        transform: skew(8deg, 0);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Transform</h1>
+    <div class="row">
+      <div class="box">Normal</div>
+      <div class="box move">Translate</div>
+      <div class="box rotate">Rotate</div>
+      <div class="box scale">Scale</div>
+      <div class="box skew">Skew</div>
+    </div>
+  </body>
+</html>
